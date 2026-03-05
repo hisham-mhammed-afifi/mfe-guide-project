@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "WebSearch(*)",
+      "WebFetch(*)",
+      "WebFetch(domain:brianschiller.com)",
+      "WebFetch(domain:smartsdlc.dev)"
+    ]
+  }
+}
