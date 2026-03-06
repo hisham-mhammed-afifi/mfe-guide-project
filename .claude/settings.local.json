@@ -4,7 +4,16 @@
       "WebSearch(*)",
       "WebFetch(*)",
       "WebFetch(domain:brianschiller.com)",
-      "WebFetch(domain:smartsdlc.dev)"
+      "WebFetch(domain:smartsdlc.dev)",
+      "WebFetch(domain:angular.dev)",
+      "WebFetch(domain:blog.angular.dev)",
+      "WebFetch(domain:blog.angular-university.io)",
+      "WebFetch(domain:angularexperts.io)",
+      "WebFetch(domain:push-based.io)",
+      "WebFetch(domain:javascript.plainenglish.io)",
+      "WebFetch(domain:dev.to)",
+      "WebFetch(domain:angular.love)",
+      "WebFetch(domain:www.angularspace.com)"
     ]
   }
 }
